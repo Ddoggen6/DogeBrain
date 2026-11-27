@@ -1,0 +1,1 @@
+The cryptography its the art of making unreadable and to make it back readable using math and coded algorithms. It have different "paths", currently i know only two:  [[ECC]] and [[RSA]]
