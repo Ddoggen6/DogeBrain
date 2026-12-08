@@ -1,0 +1,1 @@
+La biologia es la ciencia encargada de estudiar la vida, busca responder cosas como: Por que un ser humano es considerado vivo pero una roca no? Y ese tipo de cosas, ademas de darle explicacion y caracteristicas a muchas cosas como los organos, sistemas y sus estructuras y el por que funcionan. Es la fisica de la vida.

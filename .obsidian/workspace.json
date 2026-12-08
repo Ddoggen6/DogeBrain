@@ -79,7 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "ac899dd75ae2d1d3",
@@ -183,6 +183,11 @@
   },
   "active": "4cb5080dafa54435",
   "lastOpenFiles": [
+    "Biologia/Niveles de organizacion biologica..md",
+    "Biologia/Condiciones que debe cumplir algo para ser llamado ser vivo.md",
+    "Biologia/Que es la biologia?.md",
+    "Untitled.md",
+    "Biologia",
     "Cybersecurity/Cryptography/ECC.md",
     "Cybersecurity/Cryptography/Cryptography.md",
     "Cybersecurity/Cryptography/RSA.md",
