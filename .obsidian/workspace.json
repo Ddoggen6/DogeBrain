@@ -11,10 +11,14 @@
             "id": "4cb5080dafa54435",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Biologia/celula/Grupos celulares/Organismos Pluricelulares.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Organismos Pluricelulares"
             }
           }
         ]
@@ -183,9 +187,16 @@
   },
   "active": "4cb5080dafa54435",
   "lastOpenFiles": [
+    "Biologia/celula/Grupos celulares/Organismos Unicelulares.md",
+    "Biologia/celula/Teoìra celular.md",
     "Biologia/Niveles de organizacion biologica..md",
-    "Biologia/Condiciones que debe cumplir algo para ser llamado ser vivo.md",
+    "Biologia/celula/Grupos celulares/Organismos Pluricelulares.md",
+    "Biologia/celula/Grupos celulares",
+    "Biologia/celula",
+    "Biologia/celula/La celula.md",
     "Biologia/Que es la biologia?.md",
+    "Biologia/Condiciones que debe cumplir algo para ser llamado ser vivo.md",
+    "README.md",
     "Untitled.md",
     "Biologia",
     "Cybersecurity/Cryptography/ECC.md",
